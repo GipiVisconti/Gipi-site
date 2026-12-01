@@ -1299,6 +1299,74 @@ const posts = [
       },
     },
   },
+  {
+    id: 21,
+    slug: 'chi-era-pablo-picasso',
+    date: '2026-12-01',
+    type: 'character',
+    content: {
+      IT: {
+        title: 'Chi era Pablo Picasso e perché la sua arte parla ancora ai bambini',
+        excerpt:
+          'Prima ancora di imparare a parlare, Pablo Picasso disegnava.',
+        body: `<p>Prima ancora di imparare a parlare, Pablo Picasso disegnava. Si racconta che la sua prima parola non fosse "mamma" ma "piz", da lápiz, matita: una leggenda che i suoi biografi si tramandano con affetto, e che comunque racconta bene chi sarebbe diventato quel bambino nato a Malaga, in Spagna, verso la fine dell'Ottocento.</p>
+
+<p>Suo padre era pittore e insegnante di disegno, e in casa il colore e la forma erano semplicemente il linguaggio di ogni giorno. E Pablo, fin da piccolo, guardava il mondo in un modo diverso: non vedeva solo un piccione o un volto, vedeva linee da scomporre e ricomporre, superfici da girare finché non si mostravano da ogni lato insieme.</p>
+
+<p>Crescendo si spostò da una città all'altra, seguendo il lavoro del padre, e ovunque arrivasse portava con sé la stessa inquietudine: dipingere non era un compito, era il modo in cui respirava. Da ragazzo aveva già uno studio tutto suo, perché non riusciva a stare fermo dentro le regole delle accademie; sentiva che l'arte doveva muoversi insieme a lui, cambiare pelle ogni volta che lui cambiava.</p>
+
+<p>E infatti cambiò, ancora e ancora, per tutta la vita. Non si accontentò mai di uno stile, nemmeno quando quello stile gli aveva portato successo. Scompose i volti, li mostrò da più angolazioni nello stesso istante, inventò un modo di dipingere che nessuno prima di lui aveva osato: il cubismo, quella corrente che guarda la realtà a pezzi per restituircela intera, ma diversa.</p>
+
+<p>Ma Picasso non dipingeva solo forme: dipingeva quello che sentiva. Quando gli arrivò la notizia che una città spagnola, Guernica, era stata rasa al suolo da un bombardamento durante la guerra civile, si chiuse nel suo studio a Parigi e trasformò il dolore e la rabbia in un'enorme tela in bianco, nero e grigio. In quel quadro non ci sono bandiere né soldati riconoscibili, solo un cavallo che urla e una madre che piange il suo bambino, mentre sopra il caos resta accesa una sola luce. Ci lavorò per settimane, come se non potesse fare altro finché tutto quel male non fosse passato attraverso il pennello.</p>
+
+<p>Quel quadro, oggi conservato a Madrid, è diventato uno dei simboli più forti contro la guerra che l'arte abbia mai prodotto. Eppure Picasso non lo spiegò mai fino in fondo: lasciò che fosse chi guarda a trovarci il proprio significato, perché per lui l'arte doveva far sentire qualcosa, non spiegare qualcosa.</p>
+
+<p>Visse novantun anni, e fino agli ultimi giorni continuò a disegnare, dipingere, scolpire, come se una vita intera non gli fosse mai bastata per dire tutto quello che portava dentro. C'è chi lo ricorda come un genio scontroso, e chi come un uomo capace di generosità improvvise: quello che resta, in ogni racconto su di lui, è la stessa energia da bambino che lo spingeva a disegnare prima ancora di parlare.</p>
+
+<p>Forse i suoi quadri raccontano chi era Picasso meglio di qualunque biografia. Ed è quello che abbiamo provato a fare nel libro "Pablo Picasso" della collana Piccoli Grandi Eroi: raccontare ai bambini non l'artista da manuale, ma il bambino che non smise mai di guardare il mondo a modo suo.</p>`,
+      },
+      EN: {
+        title: 'Who Was Pablo Picasso, and Why His Art Still Speaks to Children',
+        excerpt:
+          'Before he could even speak, Pablo Picasso was already drawing.',
+        body: `<p>Before he could even speak, Pablo Picasso was already drawing. The story goes that his first word wasn't "mummy" but "piz," short for lápiz, pencil: a tale his biographers still love to repeat, and one that captures rather well the child he was, born in Malaga, Spain, towards the end of the nineteenth century.</p>
+
+<p>His father was a painter and a drawing teacher, and in that house colour and shape were simply the language of everyday life. And Pablo, from a very young age, saw the world differently: not just a pigeon or a face, but lines waiting to be taken apart and put back together, surfaces that could be turned until every side showed at once.</p>
+
+<p>As a boy he moved from town to town, following his father's work, and wherever he went he carried the same restlessness with him: painting was never a task, it was how he breathed. While still young he already had a studio of his own, because he couldn't bear the rules of the academies; he felt that art needed to move with him, to change skin every time he changed.</p>
+
+<p>And change he did, again and again, for the rest of his life. He never settled for one style, not even when that style had already brought him success. He broke faces apart and showed them from several angles at once, inventing a way of painting nobody before him had dared attempt: cubism, a way of looking at reality in pieces so it could be handed back to us whole, but different.</p>
+
+<p>Yet Picasso didn't paint shapes alone: he painted what he felt. When news reached him that a Spanish town called Guernica had been flattened by an air raid during the civil war, he shut himself away in his Paris studio and turned grief and fury into an enormous canvas in black, white and grey. There are no flags in that painting, no recognisable soldiers, only a screaming horse and a mother mourning her child, while a single light burns over the chaos. He worked on it for weeks, as though he could do nothing else until all that pain had passed through his brush.</p>
+
+<p>That painting, now kept in Madrid, has become one of the most powerful symbols against war that art has ever produced. Yet Picasso never fully explained it: he left it to whoever stood before it to find their own meaning, because for him art was meant to make you feel something, not to explain it.</p>
+
+<p>He lived to ninety-one, and until his final days he kept drawing, painting, sculpting, as though a whole lifetime had never quite been enough to say everything he carried inside. Some remember him as a difficult genius, others as a man capable of sudden, unexpected generosity: what remains, in every story told about him, is that same childlike energy that had him drawing before he ever learned to speak.</p>
+
+<p>His paintings, perhaps, tell us who Picasso really was better than any biography could. And that is what we tried to do in "Pablo Picasso," the book from The Great Heroes series: not to describe the artist from the textbooks, but the child who never stopped looking at the world in his own way.</p>`,
+      },
+      ES: {
+        title: 'Quién era Pablo Picasso y por qué su arte sigue hablando a los niños',
+        excerpt:
+          'Antes incluso de aprender a hablar, Pablo Picasso ya dibujaba.',
+        body: `<p>Antes incluso de aprender a hablar, Pablo Picasso ya dibujaba. Se cuenta que su primera palabra no fue "mamá" sino "piz", de lápiz: una leyenda que sus biógrafos repiten con cariño, y que retrata bastante bien a ese niño nacido en Málaga, España, hacia finales del siglo XIX.</p>
+
+<p>Su padre era pintor y profesor de dibujo, y en aquella casa el color y la forma eran, sencillamente, el idioma de cada día. Y Pablo, desde muy pequeño, miraba el mundo de otra manera: no veía solo una paloma o un rostro, veía líneas que podían deshacerse y recomponerse, superficies que giraban hasta mostrar todos sus lados a la vez.</p>
+
+<p>De niño se mudó de ciudad en ciudad, siguiendo el trabajo de su padre, y allá donde llegaba se llevaba consigo la misma inquietud: pintar no era una tarea, era su manera de respirar. Siendo aún muy joven ya tenía un estudio propio, porque no soportaba las normas de las academias; sentía que el arte debía moverse con él, cambiar de piel cada vez que él cambiaba.</p>
+
+<p>Y cambió, una y otra vez, durante toda su vida. Nunca se conformó con un solo estilo, ni siquiera cuando ese estilo ya le había dado éxito. Descompuso los rostros, los mostró desde varios ángulos a la vez, inventó una manera de pintar que nadie antes se había atrevido a probar: el cubismo, esa corriente que mira la realidad hecha pedazos para devolvérnosla entera, pero distinta.</p>
+
+<p>Pero Picasso no pintaba solo formas: pintaba lo que sentía. Cuando le llegó la noticia de que una ciudad española, Guernica, había sido arrasada por un bombardeo durante la guerra civil, se encerró en su estudio de París y convirtió el dolor y la rabia en un enorme lienzo en blanco, negro y gris. En ese cuadro no hay banderas ni soldados reconocibles, solo un caballo que grita y una madre que llora a su hijo, mientras sobre el caos queda encendida una única luz. Trabajó en él durante semanas, como si no pudiera hacer otra cosa hasta que todo aquel dolor hubiera pasado por su pincel.</p>
+
+<p>Ese cuadro, que hoy se conserva en Madrid, se ha convertido en uno de los símbolos más potentes contra la guerra que el arte haya producido jamás. Y sin embargo Picasso nunca lo explicó del todo: dejó que fuera quien lo mirara quien encontrara su propio significado, porque para él el arte debía hacer sentir algo, no explicarlo.</p>
+
+<p>Vivió noventa y un años, y hasta sus últimos días siguió dibujando, pintando, esculpiendo, como si toda una vida no le hubiera bastado nunca para decir todo lo que llevaba dentro. Hay quien lo recuerda como un genio arisco, y quien lo recuerda como un hombre capaz de generosidades repentinas: lo que queda, en cada relato sobre él, es esa misma energía de niño que lo empujaba a dibujar antes incluso de aprender a hablar.</p>
+
+<p>Quizá sus cuadros cuenten quién era Picasso mejor que cualquier biografía. Y eso es lo que hemos intentado hacer en el libro "Pablo Picasso" de la colección Pequeños Grandes Valientes: contar a los niños no al artista de los manuales, sino al niño que nunca dejó de mirar el mundo a su manera.</p>`,
+      },
+    },
+  },
 ];
 
 export const getAllPosts = () =>
