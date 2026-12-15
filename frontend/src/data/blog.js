@@ -1367,6 +1367,62 @@ const posts = [
       },
     },
   },
+  {
+    id: 22,
+    slug: 'ayrton-senna-coraggio-pioggia',
+    date: '2026-12-15',
+    type: 'character',
+    content: {
+      IT: {
+        title: 'Ayrton Senna, il coraggio di restare in pista quando piove',
+        excerpt:
+          'C\'è un modo di stare al mondo che si vede solo nei momenti difficili, quando tutti gli altri rallentano e qualcuno, invece, trova il modo di andare avanti.',
+        body: `<p>C'è un modo di stare al mondo che si vede solo nei momenti difficili, quando tutti gli altri rallentano e qualcuno, invece, trova il modo di andare avanti. Ayrton Senna lo ha imparato da bambino, in Brasile, guidando un go-kart sotto la pioggia mentre gli altri ragazzini restavano a guardare da bordo pista. E quella lezione, imparata così presto, lo ha accompagnato per tutta la vita.</p>
+
+<p>Diventato pilota di Formula 1, Senna è rimasto quel bambino che non si tirava indietro davanti al maltempo. Le gare bagnate, che per molti altri piloti significavano paura e rinuncia, per lui diventavano l'occasione per mostrare chi era veramente. Vinceva più della metà delle corse sotto la pioggia, un risultato che nessun altro campione della storia della Formula 1 è mai riuscito a eguagliare, ed è proprio in quelle condizioni che il suo talento sembrava trovare la forma più pura.</p>
+
+<p>Ma la sua storia non è fatta soltanto di velocità e di titoli mondiali. Senna credeva che il proprio dono non gli appartenesse del tutto, e che qualcosa andasse restituito a chi aveva avuto meno fortuna di lui. Negli ultimi mesi della sua vita ne parlava con la sorella Viviane, immaginando un progetto che aiutasse i bambini poveri del Brasile ad andare a scuola.</p>
+
+<p>Non ha fatto in tempo a vederlo nascere. Il primo maggio 1994, durante una gara a Imola, la sua auto è uscita di pista e Senna è morto lì, sul circuito che amava e temeva allo stesso tempo. Aveva trentaquattro anni, e in Brasile milioni di persone hanno pianto la sua morte come si piange qualcuno di famiglia.</p>
+
+<p>E quello che lui non ha potuto costruire, la sua famiglia lo ha costruito per lui: è nato l'Instituto Ayrton Senna, che da allora ha aiutato milioni di bambini brasiliani ad avere un'istruzione. In un certo senso, la sua corsa più importante è cominciata proprio dopo la fine.</p>
+
+<p>Chi conosce questa storia riconosce in Senna qualcosa che riguarda tutti, non solo chi ama i motori: l'idea che si può scegliere di restare in pista anche quando la strada si fa scivolosa, e che il coraggio, più che assenza di paura, è la capacità di correre lo stesso. È da qui che nasce "Ayrton Senna", il libro della collana Piccoli Grandi Eroi.</p>`,
+      },
+      EN: {
+        title: 'Ayrton Senna: the courage to stay on track when it rains',
+        excerpt:
+          'There is a way of facing the world that only shows itself in difficult moments, when everyone else slows down and someone, instead, finds a way to keep going.',
+        body: `<p>There is a way of facing the world that only shows itself in difficult moments, when everyone else slows down and someone, instead, finds a way to keep going. Ayrton Senna learnt this as a child, in Brazil, driving a go-kart through the rain while the other boys stood at the trackside and watched. And that lesson, learnt so early, stayed with him for the rest of his life.</p>
+
+<p>By the time he became a Formula 1 driver, Senna was still that boy who never backed away from bad weather. Wet races, which for many other drivers meant fear and hesitation, became for him a chance to show who he really was. He won more than half of the races held in the rain, a record no other champion in the history of Formula 1 has ever matched, and it was precisely in those conditions that his talent seemed to find its purest form.</p>
+
+<p>But his story is not only made of speed and world titles. Senna believed that his gift did not fully belong to him, and that something needed to be given back to those less fortunate than himself. In the last months of his life, he spoke about this with his sister Viviane, imagining a project that would help poor children in Brazil to go to school.</p>
+
+<p>He never lived to see it come true. On the first of May 1994, during a race at Imola, his car left the track and Senna died there, on the circuit he both loved and feared. He was thirty-four years old, and in Brazil millions of people mourned his death as they would mourn a member of their own family.</p>
+
+<p>And what he was unable to build, his family built for him: the Instituto Ayrton Senna was founded, and since then it has helped millions of Brazilian children gain an education. In a way, his most important race began right after the end.</p>
+
+<p>Anyone who knows this story recognises in Senna something that speaks to everyone, not only to those who love motor racing: the idea that we can choose to stay on track even when the road turns slippery, and that courage, more than the absence of fear, is the ability to race on regardless. This is where "Ayrton Senna" comes from, the book from The Great Heroes collection.</p>`,
+      },
+      ES: {
+        title: 'Ayrton Senna, el coraje de seguir en pista cuando llueve',
+        excerpt:
+          'Hay una manera de estar en el mundo que solo se manifiesta en los momentos difíciles, cuando todos los demás aminoran la marcha y alguien, en cambio, encuentra el modo de seguir adelante.',
+        body: `<p>Hay una manera de estar en el mundo que solo se manifiesta en los momentos difíciles, cuando todos los demás aminoran la marcha y alguien, en cambio, encuentra el modo de seguir adelante. Ayrton Senna aprendió esto de niño, en Brasil, conduciendo un kart bajo la lluvia mientras los demás chavales se quedaban mirando desde el borde de la pista. Y esa lección, aprendida tan pronto, lo acompañó durante toda su vida.</p>
+
+<p>Convertido en piloto de Fórmula 1, Senna seguía siendo aquel niño que no se echaba atrás ante el mal tiempo. Las carreras con lluvia, que para muchos otros pilotos significaban miedo y renuncia, se convertían para él en la ocasión de mostrar quién era en realidad. Ganaba más de la mitad de las carreras disputadas bajo la lluvia, un resultado que ningún otro campeón en la historia de la Fórmula 1 ha logrado igualar, y era precisamente en esas condiciones donde su talento parecía alcanzar su forma más pura.</p>
+
+<p>Pero su historia no está hecha solo de velocidad y títulos mundiales. Senna creía que su don no le pertenecía del todo, y que algo debía devolverse a quienes habían tenido menos suerte que él. En los últimos meses de su vida hablaba de ello con su hermana Viviane, imaginando un proyecto que ayudara a los niños pobres de Brasil a ir a la escuela.</p>
+
+<p>No llegó a verlo hecho realidad. El primero de mayo de 1994, durante una carrera en Imola, su coche se salió de la pista y Senna murió allí, en el circuito que amaba y temía a la vez. Tenía treinta y cuatro años, y en Brasil millones de personas lloraron su muerte como se llora a alguien de la familia.</p>
+
+<p>Y lo que él no pudo construir, su familia lo construyó por él: nació el Instituto Ayrton Senna, que desde entonces ha ayudado a millones de niños brasileños a recibir una educación. En cierto sentido, su carrera más importante empezó justo después del final.</p>
+
+<p>Quien conoce esta historia reconoce en Senna algo que nos concierne a todos, no solo a quienes aman los motores: la idea de que se puede elegir seguir en pista incluso cuando el camino se vuelve resbaladizo, y que el coraje, más que la ausencia de miedo, es la capacidad de seguir corriendo de todos modos. De ahí nace "Ayrton Senna", el libro de la colección Pequeños Grandes Valientes.</p>`,
+      },
+    },
+  },
 ];
 
 export const getAllPosts = () =>
