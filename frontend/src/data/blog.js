@@ -1423,6 +1423,74 @@ const posts = [
       },
     },
   },
+  {
+    id: 23,
+    slug: 'regalare-un-libro-a-un-bambino-storia-vera',
+    date: '2026-12-19',
+    type: 'advice',
+    content: {
+      IT: {
+        title: 'Regalare un libro a un bambino: perché scegliere una storia vera',
+        excerpt:
+          'Un libro regalato non chiede di essere letto subito: può aspettare finché incontra la curiosità del bambino. Scegliere una storia vera e rispettare i suoi interessi trasforma il dono in un invito senza pressione.',
+        body: `<p>Un libro regalato non finisce nel momento in cui viene tolta la carta. Può restare chiuso per qualche giorno, poi ricomparire sul divano o accanto al letto e diventare un luogo nel quale tornare. È questa possibilità, silenziosa e imprevedibile, a rendere il libro un dono diverso dagli altri: non chiede di essere letto tutto subito, aspetta il momento in cui una storia incontra la curiosità di chi la riceve.</p>
+
+<p>Scegliere un libro per un bambino, però, non significa affidarsi soltanto all’età indicata sulla copertina. Quell’informazione aiuta, ma non racconta che cosa lo interessa o quali immagini lo trattengono su una pagina. Conoscere le sue preferenze rende il dono più personale; la ricerca sulla scelta dei libri mostra, infatti, che la motivazione cresce quando i bambini possono avvicinarsi a letture legate ai propri interessi e sentono rispettate le loro inclinazioni.</p>
+
+<p>E una storia vera può offrire un incontro particolare. Il personaggio, che oggi ricordiamo per un risultato importante, all’inizio non sapeva dove lo avrebbe portato quel cammino; osservare le sue scelte e gli ostacoli documentati che ha affrontato permette di vedere l’impresa da una misura più umana. Non occorre trasformare quella vita in una lezione: basta lasciare che il bambino scopra una persona reale, vissuta in un tempo e in un luogo diversi dai suoi, e trovi da sé ciò che lo sorprende.</p>
+
+<p>Quando doniamo un libro, a volte lo accompagniamo con un’aspettativa nascosta. Vorremmo che fosse letto subito o che insegnasse qualcosa di preciso, ma un regalo perde parte della sua libertà se diventa una verifica. Possiamo sfogliarlo insieme e poi lasciarlo a portata di mano, senza chiedere al bambino di dimostrare che gli è piaciuto. La lettura condivisa nasce dalla vicinanza, non dalla prestazione; anche soffermarsi sulle figure o interrompersi prima della fine può essere un modo pieno di abitare quelle pagine.</p>
+
+<p>Anche la forma del libro conta, soprattutto quando la lettura autonoma è agli inizi. Una pagina ariosa consente di orientarsi senza fretta, mentre l’illustrazione accompagna il testo e offre un sostegno quando una parola sembra difficile. Un libro accessibile non impoverisce la storia: sceglie con cura che cosa mostrare, affinché il bambino possa procedere con sicurezza e conservare il desiderio di continuare.</p>
+
+<p>Quando ho creato Piccoli Grandi Eroi, sono partita da questa attenzione. Volevo raccontare vite reali attraverso biografie illustrate che non mettessero pressione a chi stava imparando a leggere; per questo lavoro sul ritmo delle pagine e su parole comprensibili, cercando di avvicinare ogni personaggio senza ridurlo a una frase motivazionale. Il libro può essere letto insieme oppure esplorato in autonomia, secondo il momento e il modo che il bambino preferisce.</p>
+
+<p>E il dono continua anche dopo l’ultima pagina, perché una storia può far nascere una domanda o condurre verso un altro personaggio. Non sappiamo quale dettaglio resterà nella memoria, né quando tornerà a farsi sentire; possiamo soltanto offrire il primo incontro e lasciare che il libro trovi un posto.</p>
+
+<p>Forse, prima di scegliere, potremmo domandarci non quale insegnamento vogliamo consegnare, ma con quale storia il bambino avrebbe piacere di trascorrere un po’ di tempo.</p>`,
+      },
+      EN: {
+        title: 'Giving a child a book: why choose a true story',
+        excerpt:
+          'A gifted book does not have to be read at once: it can wait until it meets a child’s curiosity. Choosing a true story and respecting their interests turns the gift into a gentle invitation, without pressure.',
+        body: `<p>A book’s life as a gift does not end when the wrapping paper comes off. It may remain closed for a few days, then reappear on the sofa or beside the bed and become a place to which a child can return. This quiet, unpredictable possibility is what makes a book different from other presents: it does not ask to be read all at once, but waits for the moment when a story meets the curiosity of the person receiving it.</p>
+
+<p>Choosing a book for a child, however, means looking beyond the age printed on the cover. That information is useful, but it cannot tell us what interests the child or which pictures will make them linger on a page. Knowing their preferences makes the gift more personal; research into children’s book choices shows that motivation grows when children can approach books connected with their interests and feel that their inclinations are respected.</p>
+
+<p>And a true story can offer a particular kind of encounter. The person, whom we now remember for an important achievement, did not know at the beginning where that path would lead; looking at their choices and the documented obstacles they faced allows us to see the achievement on a more human scale. There is no need to turn that life into a lesson: we can let the child discover a real person, who lived in a different time and place, and find for themselves what surprises them.</p>
+
+<p>When we give a book, we sometimes attach an unspoken expectation to it. We would like it to be read immediately or to teach something specific, but a present loses some of its freedom when it becomes a test. We can look through it together and then leave it within reach, without asking the child to prove that they enjoyed it. Shared reading grows from closeness, not performance; lingering over the pictures or stopping before the end can also be a complete way of inhabiting those pages.</p>
+
+<p>The form of the book matters too, especially when independent reading is just beginning. An uncluttered page allows the reader to find their way without hurry, while the illustration accompanies the text and offers support when a word seems difficult. An accessible book does not diminish the story: it chooses carefully what to show so that the child can move forward with confidence and still want to continue.</p>
+
+<p>When I created The Great Heroes, I began with this attention to the reader. I wanted to tell real lives through illustrated biographies that would not place pressure on children who were learning to read; that is why I work on the rhythm of the pages and use understandable words, seeking to bring each person closer without reducing them to a motivational phrase. The book can be read together or explored independently, according to the moment and in the way the child prefers.</p>
+
+<p>And the gift continues beyond the final page, because a story may give rise to a question or lead towards another person. We do not know which detail will stay in the child’s memory, or when it will make itself felt again; we can only offer that first encounter and allow the book to find a place.</p>
+
+<p>Perhaps, before choosing, we could ask ourselves not what lesson we want to deliver, but which story the child might enjoy spending some time with.</p>`,
+      },
+      ES: {
+        title: 'Regalar un libro a un niño: por qué elegir una historia real',
+        excerpt:
+          'Un libro regalado no tiene que leerse enseguida: puede esperar hasta encontrarse con la curiosidad del niño. Elegir una historia real y respetar sus intereses convierte el regalo en una invitación sin presión.',
+        body: `<p>La vida de un libro como regalo no termina cuando se retira el papel que lo envuelve. Puede permanecer cerrado durante unos días, reaparecer después en el sofá o junto a la cama y convertirse en un lugar al que regresar. Esta posibilidad, silenciosa e imprevisible, hace que el libro sea un regalo diferente: no pide que lo lean entero enseguida, sino que espera el momento en el que una historia se encuentra con la curiosidad de quien la recibe.</p>
+
+<p>Elegir un libro para un niño, sin embargo, no significa fijarse únicamente en la edad indicada en la cubierta. Esa información resulta útil, pero no cuenta qué le interesa o qué imágenes consiguen retenerlo en una página. Conocer sus preferencias hace que el regalo sea más personal; las investigaciones sobre la elección de libros muestran, de hecho, que la motivación crece cuando los niños pueden acercarse a lecturas vinculadas con sus intereses y sienten que sus inclinaciones son respetadas.</p>
+
+<p>Y una historia real puede ofrecer un encuentro especial. La persona, a la que hoy recordamos por un logro importante, al principio no sabía adónde la llevaría aquel camino; observar sus decisiones y los obstáculos documentados a los que se enfrentó permite contemplar la hazaña a una escala más humana. No es necesario convertir esa vida en una lección: basta con dejar que el niño descubra a una persona real, que vivió en un tiempo y un lugar diferentes de los suyos, y encuentre por sí mismo aquello que lo sorprende.</p>
+
+<p>Cuando regalamos un libro, a veces lo acompañamos de una expectativa que no expresamos. Quisiéramos que se leyera enseguida o que enseñase algo concreto, pero un regalo pierde parte de su libertad si se convierte en una prueba. Podemos hojearlo juntos y después dejarlo a su alcance, sin pedirle al niño que demuestre que le ha gustado. La lectura compartida nace de la cercanía, no del rendimiento; detenerse en las ilustraciones o interrumpir la lectura antes del final también puede ser una forma plena de habitar esas páginas.</p>
+
+<p>La forma del libro también importa, sobre todo cuando la lectura autónoma está comenzando. Una página despejada permite orientarse sin prisa, mientras la ilustración acompaña el texto y ofrece apoyo cuando una palabra parece difícil. Un libro accesible no empobrece la historia: escoge con cuidado qué mostrar, para que el niño pueda avanzar con seguridad y conserve el deseo de continuar.</p>
+
+<p>Cuando creé Pequeños Grandes Valientes, partí de esta atención hacia el lector. Quería contar vidas reales mediante biografías ilustradas que no presionasen a quienes estaban aprendiendo a leer; por eso trabajo el ritmo de las páginas y utilizo palabras comprensibles, intentando acercar cada personaje sin reducirlo a una frase motivacional. El libro puede leerse en compañía o explorarse con autonomía, según el momento y del modo que el niño prefiera.</p>
+
+<p>Y el regalo continúa después de la última página, porque una historia puede hacer que nazca una pregunta o conducir hacia otro personaje. No sabemos qué detalle permanecerá en la memoria ni cuándo volverá a hacerse sentir; solo podemos ofrecer el primer encuentro y dejar que el libro encuentre un lugar.</p>
+
+<p>Quizá, antes de elegir, podríamos preguntarnos no qué enseñanza queremos entregar, sino con qué historia le gustaría al niño pasar un poco de tiempo.</p>`,
+      },
+    },
+  },
 ];
 
 export const getAllPosts = () =>
